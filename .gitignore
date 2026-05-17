@@ -1,0 +1,29 @@
+# Trong Git Bash
+cat > .gitignore << 'EOF'
+# Datasets (quá to để push lên GitHub)
+data/
+*.npz
+*.7z
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained models (cũng to)
+models/
+*.keras
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual env
+venv/
+env/
+EOF
